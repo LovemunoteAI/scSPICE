@@ -47,3 +47,10 @@ Clone the repository:
 ```bash
 git clone https://github.com/LovemunoteAI/scSPICE.git
 cd scSPICE
+
+## Usage
+
+Run the main script with:
+
+```bash
+python run_train.py
