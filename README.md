@@ -40,17 +40,11 @@ Finally, scSPICE applies **dense cross-modality alignment constraints** to recon
 
 ---
 
-## Repository Structure
+## Installation
 
-```text
-.
-├── LICENSE
-├── README.md
-├── __init__.py
-├── config.py
-├── datasets.py
-├── losses.py
-├── metrics.py
-├── model.py
-├── run_train.py
-└── utils.py
+Clone the repository:
+
+```bash
+git clone https://github.com/LovemunoteAI/scSPICE.git
+cd scSPICE
+python run_train.py
